@@ -9,7 +9,6 @@ Eloquentモデルを使って「ブログシステム」の投稿一覧機能を
 - Laravel 10.x
 - Eloquent ORM
 - MySQL
-（**他に使ったものがあれば追記してください**）
 
 ## 学んだこと
 - Eloquent モデルを使ったCRUD操作（Model::all(), create(), update(), delete()）
@@ -18,3 +17,4 @@ Eloquentモデルを使って「ブログシステム」の投稿一覧機能を
 
 ## 動作確認
 http://localhost/posts にアクセス
+

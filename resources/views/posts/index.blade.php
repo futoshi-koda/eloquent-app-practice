@@ -13,7 +13,7 @@
         table {
             border-collapse: collapse;
             width: 100%;
-            max-width: 800px;
+            max-width: 800;
         }
 
         th,
@@ -64,6 +64,7 @@
                 <th>ID</th>
                 <th>タイトル</th>
                 <th>公開日時</th>
+                <th>内容</th>
                 <th>操作</th>
             </tr>
         </thead>
@@ -73,6 +74,10 @@
                     <td>{{ $post->id }}</td>
                     <td>{{ $post->title }}</td>
                     <td>{{ $post->published_at?->format('Y/m/d H:i') ?? '下書き' }}</td>
+
+                    {{--投稿内容のカラムを追加。10文字以上の場合は．．．表示するようにアレンジ--}}
+                    <td>{{ Str::limit($post->content, 10)}}</td>
+
                     <td>
                         <a href="/posts/{{ $post->id }}/edit" class="btn">編集</a>
                         <form action="/posts/{{ $post->id }}" method="POST" style="display:inline;">
